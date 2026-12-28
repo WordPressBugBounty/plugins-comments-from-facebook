@@ -619,11 +619,11 @@ class wpdevart_comment_admin_menu {
 
 	public function featured_themes() {
 		$themes_array = array(
-			'tistore' => array(
-				'image_url' => $this->plugin_url . 'images/featured_themes/tistore.jpg',
-				'site_url' => 'https://wpdevart.com/tistore-best-ecommerce-theme-for-wordpress/',
-				'title' => 'TiStore',
-				'description' => 'TiStore is one of the best eCommerce WordPress themes that is fully integrated with WooCommerce.',
+			'newspaper' => array(
+				'image_url' => $this->plugin_url . 'images/featured_themes/newspaper.jpg',
+				'site_url' => 'https://wpdevart.com/wordpress-newspaper-theme/',
+				'title' => 'Newspaper',
+				'description' => 'Newspaper WDA is for publishers who want to create a professional and beautiful news website',
 			),
 			'megastore' => array(
 				'image_url' => $this->plugin_url . 'images/featured_themes/megastore.jpg',
@@ -643,11 +643,11 @@ class wpdevart_comment_admin_menu {
 				'title' => 'Cake Shop',
 				'description' => 'WordPress Cake Shop is a multi-purpose WooCommerce-ready theme.',
 			),
-			'flowershop' => array(
-				'image_url' => $this->plugin_url . 'images/featured_themes/flowershop.jpg',
-				'site_url' => 'https://wpdevart.com/wordpress-flower-shop-theme/',
-				'title' => 'Flower Shop',
-				'description' => 'WordPress Flower Shop is a responsive and WooCommerce-ready theme developed by our team.',
+			'fitness-and-gym' => array(
+				'image_url' => $this->plugin_url . 'images/featured_themes/fitness-and-gym.jpg',
+				'site_url' => 'https://wpdevart.com/wordpress-fitness-gym-theme/',
+				'title' => 'Fitness & Gym',
+				'description' => 'Fitness & Gym is a dynamic, modern, and visually striking theme designed for fitness businesses.',
 			),
 			'coffeeshop' => array(
 				'image_url' => $this->plugin_url . 'images/featured_themes/coffeeshop.jpg',
@@ -661,17 +661,17 @@ class wpdevart_comment_admin_menu {
 				'title' => 'Wedding Planner',
 				'description' => 'Wedding Planner is a responsive WordPress theme that is fully integrated with WooCommerce.',
 			),
-			'Amberd' => array(
-				'image_url' => $this->plugin_url . 'images/featured_themes/Amberd.jpg',
-				'site_url' => 'https://wpdevart.com/amberd-wordpress-online-store-theme/',
-				'title' => 'AmBerd',
-				'description' => 'AmBerd has all the necessary features and functionality to create a beautiful WordPress website.',
+			'tistore' => array(
+				'image_url' => $this->plugin_url . 'images/featured_themes/tistore.jpg',
+				'site_url' => 'https://wpdevart.com/tistore-best-ecommerce-theme-for-wordpress/',
+				'title' => 'TiStore',
+				'description' => 'TiStore is one of the best eCommerce WordPress themes that is fully integrated with WooCommerce.',
 			),
-			'bookshop' => array(
-				'image_url' => $this->plugin_url . 'images/featured_themes/bookshop.jpg',
-				'site_url' => 'https://wpdevart.com/wordpress-book-shop-theme/',
-				'title' => 'Book Shop',
-				'description' => 'The Book Shop WordPress theme is a fresh and well-designed theme for creating bookstores or book blogs.',
+			'authorwriter' => array(
+				'image_url' => $this->plugin_url . 'images/featured_themes/author-writer.jpg',
+				'site_url' => 'https://wpdevart.com/wordpress-author-writer-theme/',
+				'title' => 'Author: Writer',
+				'description' => 'It offers a modern design with features designed for showcasing books, author profiles, book sales, etc.',
 			),
 			'ecommercemodernstore' => array(
 				'image_url' => $this->plugin_url . 'images/featured_themes/ecommercemodernstore.jpg',
@@ -711,7 +711,7 @@ class wpdevart_comment_admin_menu {
 			),
 			'clothing' => array(
 				'image_url' => $this->plugin_url . 'images/featured_themes/clothing.jpg',
-				'site_url' => 'https://wpdevart.com/tistore-best-ecommerce-theme-for-wordpress/',
+				'site_url' => 'https://wpdevart.com/wordpress-clothing-theme/',
 				'title' => 'Clothing',
 				'description' => 'The Clothing WordPress theme is one of the best responsive eCommerce themes available for WordPress.',
 			),

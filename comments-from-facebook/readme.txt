@@ -3,7 +3,7 @@ Contributors: wpdevart
 Tags: Facebook, facebook comments, social comments, comments, wordpress comments 
 Requires at least: 2.9
 Tested up to: 7.2
-Stable tag: 2.7.3
+Stable tag: 2.7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -44,6 +44,7 @@ You can upgrade the plugin to [Facebook Comments Pro](https://wpdevart.com/wordp
 
 ### Our Plugins
 
+[WooCommerce Payment Plans Plugin](https://wordpress.org/plugins/wpdevart-deposits-payment-plans-for-woocommerce/)
 [WooCommerce Request a Quote Plugin](https://wordpress.org/plugins/wpdevart-request-a-quote-quote-to-order-for-woocommerce/)
 [WooCommerce Estimated Delivery Date Plugin](https://wordpress.org/plugins/wpdevart-estimated-delivery-date-for-woocommerce/)
 [WooCommerce Pre-Orders Plugin](https://wordpress.org/plugins/wpdevart-pre-orders-for-woocommerce/)
@@ -116,6 +117,10 @@ Yes, If you are logged in(Fb account) then you will see the moderate options for
 4.  Back-end posts/pages enable option
 
 == Changelog ==
+
+= 2.7.4 ==
+
+* The featured themes list has been updated.
 
 = 2.7.3 ==
 
